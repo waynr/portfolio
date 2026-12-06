@@ -1,3 +1,9 @@
+# ARCHIVED!
+
+> [!WARNING]
+> This was an experimental proof-of-concept that technically belongs to my former employer. Since I left that employer, I have entirely rewritten the
+> project. The code can now be found at https://git.sr.ht/~waynr/portfolio
+
 # portfolio
 
 Portfolio is a [distribution
